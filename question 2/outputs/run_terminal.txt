@@ -1,0 +1,11 @@
+Parent: created child 0 with PID 31527
+Child 0: completed normal work
+Parent: created child 1 with PID 31528
+Parent: created child 2 with PID 31529
+Parent: reaped PID 31527, exit status 0
+Child 2: simulating an unresponsive process
+Child 1: completed normal work
+Parent: reaped PID 31528, exit status 0
+Parent: child PID 31529 exceeded 3 seconds; sent SIGTERM
+Parent: reaped PID 31529, terminated by signal 15
+Parent: all children were reaped; no zombies remain

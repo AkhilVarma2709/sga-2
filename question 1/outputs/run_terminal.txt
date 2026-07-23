@@ -1,0 +1,10 @@
+Duplicate Submission Backup Report
+Files processed: 4
+Duplicates found: 1
+Unique files backed up: 3
+
+Details:
+BACKED UP: input_submissions/diana_assignment.txt
+BACKED UP: input_submissions/alice_assignment.txt
+BACKED UP: input_submissions/bob_assignment.txt
+DUPLICATE: input_submissions/carol_assignment.txt

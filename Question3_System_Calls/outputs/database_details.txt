@@ -1,1 +1,0 @@
--rw-r-----@ 1 apple  staff  168 Jul 23 22:11 employee_records.dat

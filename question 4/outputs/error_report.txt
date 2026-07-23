@@ -1,0 +1,2 @@
+2026-07-23 09:02:01 ERROR disk space low
+2026-07-23 09:02:03 ERROR cleanup failed

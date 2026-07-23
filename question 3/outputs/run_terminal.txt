@@ -1,0 +1,4 @@
+Created employee_records.dat and wrote 3 employee records.
+Updated record 101: ID=101, Name=Bilal Khan, Department=Finance, Salary=72000
+Retrieved record 102: ID=102, Name=Chen, Department=Support, Salary=60000
+Closed the file successfully.
