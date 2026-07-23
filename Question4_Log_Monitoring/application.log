@@ -1,0 +1,5 @@
+2026-07-23 09:00:00 INFO service started
+2026-07-23 09:01:00 INFO request accepted
+2026-07-23 09:01:01 ERROR database connection failed
+2026-07-23 09:01:02 WARNING retry scheduled
+2026-07-23 09:01:03 ERROR retry limit exceeded

@@ -1,0 +1,4 @@
+Created employee_records.dat and wrote 3 fixed-size records.
+Updated only record 101: ID=101, name=Bilal Khan, department=Finance, salary=72000
+Retrieved record 102 directly: ID=102, name=Chen, department=Support, salary=60000
+Closed file descriptor successfully.

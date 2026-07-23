@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+  <rect width="1000" height="300" fill="#101418"/><rect width="1000" height="42" fill="#29313a"/>
+  <circle cx="24" cy="21" r="7" fill="#ff5f57"/><circle cx="48" cy="21" r="7" fill="#febc2e"/><circle cx="72" cy="21" r="7" fill="#28c840"/>
+  <text x="95" y="27" fill="#dce3ea" font-family="monospace" font-size="16">Question 3 — terminal execution</text>
+  <g fill="#e8edf2" font-family="monospace" font-size="17">
+    <text x="28" y="80" fill="#7ee787">$ ./employee_records</text><text x="28" y="115">Created employee_records.dat and wrote 3 fixed-size records.</text>
+    <text x="28" y="150">Updated only record 101: ID=101, name=Bilal Khan, department=Finance, salary=72000</text>
+    <text x="28" y="185">Retrieved record 102 directly: ID=102, name=Chen, department=Support, salary=60000</text>
+    <text x="28" y="220">Closed file descriptor successfully.</text><text x="28" y="265" fill="#7ee787">$ ls -l employee_records.dat</text>
+    <text x="390" y="265">-rw-r-----  1 apple  staff  168 employee_records.dat</text>
+  </g>
+</svg>
